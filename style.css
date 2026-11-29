@@ -877,3 +877,53 @@ h1 em, h2 em {
   h2 { font-size: clamp(57px, 12vw, 78px); line-height: .86; letter-spacing: -.04em; }
   .service h3 { font-size: 27px; }
 }
+
+
+/* LEOZONA+ animated ambient background */
+body {
+  position: relative;
+  isolation: isolate;
+  background-color: #080809;
+}
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: -18%;
+  z-index: -1;
+  pointer-events: none;
+}
+body::before {
+  background:
+    radial-gradient(ellipse at 18% 28%, rgba(188, 20, 43, .20), transparent 34%),
+    radial-gradient(ellipse at 78% 38%, rgba(112, 12, 29, .16), transparent 31%),
+    radial-gradient(ellipse at 56% 86%, rgba(92, 20, 28, .13), transparent 36%),
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, .025), transparent 54%);
+  filter: blur(34px);
+  opacity: .9;
+  transform: translate3d(-3%, -2%, 0) scale(1.05);
+  animation: leozonaAmbientFlow 28s ease-in-out infinite alternate;
+}
+body::after {
+  inset: -10%;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 92px 92px;
+  opacity: .22;
+  mask-image: radial-gradient(ellipse at 50% 45%, #000 18%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 45%, #000 18%, transparent 78%);
+  animation: leozonaGridDrift 42s linear infinite;
+}
+@keyframes leozonaAmbientFlow {
+  0% { transform: translate3d(-4%, -2%, 0) scale(1.02) rotate(-2deg); }
+  50% { transform: translate3d(2%, 3%, 0) scale(1.12) rotate(2deg); }
+  100% { transform: translate3d(-1%, 5%, 0) scale(1.06) rotate(-1deg); }
+}
+@keyframes leozonaGridDrift {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 92px 46px, 46px 92px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before, body::after { animation: none !important; }
+}
