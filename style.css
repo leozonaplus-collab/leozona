@@ -833,3 +833,47 @@ header .menu {
     transition: none !important;
   }
 }
+
+
+/* LEOZONA+ luxury typography system */
+h1, h2, .service h3, .project h3, .price-card h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-weight: 600;
+  font-optical-sizing: auto;
+}
+h1 {
+  font-size: clamp(90px, 12vw, 174px);
+  line-height: .76;
+  letter-spacing: -.055em;
+}
+h2 {
+  font-size: clamp(62px, 8.5vw, 112px);
+  line-height: .82;
+  letter-spacing: -.045em;
+}
+h1 em, h2 em {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: -.035em;
+}
+.service h3 {
+  font-size: clamp(27px, 3vw, 38px);
+  line-height: .95;
+  letter-spacing: -.025em;
+}
+.project h3, .price-card h3 {
+  font-size: 29px;
+  line-height: 1;
+  letter-spacing: -.025em;
+}
+.description, .work-intro, .pricing-intro, .pricing-note,
+.service p, .statement p:last-of-type, .contact p:not(.eyebrow),
+.project p, .price-desc, .price-card li {
+  font-family: 'Manrope', sans-serif;
+}
+@media(max-width:750px) {
+  h1 { font-size: clamp(78px, 17vw, 112px); line-height: .8; letter-spacing: -.05em; }
+  h2 { font-size: clamp(57px, 12vw, 78px); line-height: .86; letter-spacing: -.04em; }
+  .service h3 { font-size: 27px; }
+}
