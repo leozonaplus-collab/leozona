@@ -99,6 +99,55 @@ footer{padding:30px 7%;border-top:1px solid #ffffff20;display:flex;justify-conte
   .hero h1 { font-size: clamp(66px, 15vw, 100px); letter-spacing: -.05em; }
   .card h2 { font-size: 29px; }
 }
+
+/* LEOZONA+ animated ambient background */
+body {
+  position: relative;
+  isolation: isolate;
+  background-color: #080809;
+}
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: -18%;
+  z-index: -1;
+  pointer-events: none;
+}
+body::before {
+  background:
+    radial-gradient(ellipse at 18% 28%, rgba(188, 20, 43, .20), transparent 34%),
+    radial-gradient(ellipse at 78% 38%, rgba(112, 12, 29, .16), transparent 31%),
+    radial-gradient(ellipse at 56% 86%, rgba(92, 20, 28, .13), transparent 36%),
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, .025), transparent 54%);
+  filter: blur(34px);
+  opacity: .9;
+  transform: translate3d(-3%, -2%, 0) scale(1.05);
+  animation: leozonaAmbientFlow 28s ease-in-out infinite alternate;
+}
+body::after {
+  inset: -10%;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 92px 92px;
+  opacity: .22;
+  mask-image: radial-gradient(ellipse at 50% 45%, #000 18%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 45%, #000 18%, transparent 78%);
+  animation: leozonaGridDrift 42s linear infinite;
+}
+@keyframes leozonaAmbientFlow {
+  0% { transform: translate3d(-4%, -2%, 0) scale(1.02) rotate(-2deg); }
+  50% { transform: translate3d(2%, 3%, 0) scale(1.12) rotate(2deg); }
+  100% { transform: translate3d(-1%, 5%, 0) scale(1.06) rotate(-1deg); }
+}
+@keyframes leozonaGridDrift {
+  from { background-position: 0 0, 0 0; }
+  to { background-position: 92px 46px, 46px 92px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before, body::after { animation: none !important; }
+}
 </style></head><body><header><a class="logo" href="index.html">LEOZONA<span>+</span></a><nav><a href="index.html">HOME</a><a href="index.html#services">SERVICES</a><a href="index.html#contact">CONTACT</a></nav><a class="back" href="index.html">← BACK</a></header><section class="hero"><p class="eyebrow">LEOZONA+ / PROJECT ARCHIVE</p><h1>SELECTED<br><em>PROJECTS.</em></h1><p>Eight creative website concepts. Each project has its own identity, visual language and experience. Scan a QR code or open a live demo.</p></section><main><div class="grid"><article class="card"><a href="demos/restaurant/" target="_blank" rel="noopener"><div class="art restaurant"><span>EMBER</span></div></a><div class="meta">HOSPITALITY / RESTAURANT</div><h2>EMBER</h2><p>A modern dining house</p><div class="qr-row"><img loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fleozonaplus-collab.github.io%2Fleozona%2Fdemos%2Frestaurant%2F" alt="QR code for EMBER"><a href="demos/restaurant/" target="_blank" rel="noopener">OPEN PROJECT ↗</a></div></article>
 <article class="card"><a href="demos/real-estate/" target="_blank" rel="noopener"><div class="art real-estate"><span>ATELIER</span></div></a><div class="meta">REAL ESTATE / PROPERTY</div><h2>ATELIER</h2><p>Exceptional property, considered living</p><div class="qr-row"><img loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fleozonaplus-collab.github.io%2Fleozona%2Fdemos%2Freal-estate%2F" alt="QR code for ATELIER"><a href="demos/real-estate/" target="_blank" rel="noopener">OPEN PROJECT ↗</a></div></article>
 <article class="card"><a href="demos/tech/" target="_blank" rel="noopener"><div class="art tech"><span>NEXORA</span></div></a><div class="meta">TECHNOLOGY / SAAS</div><h2>NEXORA</h2><p>Independent digital product studio</p><div class="qr-row"><img loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fleozonaplus-collab.github.io%2Fleozona%2Fdemos%2Ftech%2F" alt="QR code for NEXORA"><a href="demos/tech/" target="_blank" rel="noopener">OPEN PROJECT ↗</a></div></article>
