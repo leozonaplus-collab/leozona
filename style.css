@@ -927,3 +927,9 @@ body::after {
 @media (prefers-reduced-motion: reduce) {
   body::before, body::after { animation: none !important; }
 }
+
+
+/* Typography refresh — keep the entire pricing section untouched */
+body, body :not(.pricing-section):not(.pricing-section *) {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
