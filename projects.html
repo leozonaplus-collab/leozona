@@ -13,6 +13,62 @@ main{padding:35px 8% 110px}.grid{display:grid;grid-template-columns:repeat(2,min
 .qr-row{display:flex;align-items:center;gap:16px;border-top:1px solid #ffffff20;margin-top:20px;padding-top:17px}.qr-row img{width:92px;height:92px;background:#fff;padding:5px}.qr-row a{font:10px 'DM Mono',monospace;color:var(--red);letter-spacing:.5px}.qr-row a:hover{color:white}
 footer{padding:30px 7%;border-top:1px solid #ffffff20;display:flex;justify-content:space-between;align-items:center;color:#888;font:10px 'DM Mono',monospace;gap:20px}.credit{text-align:center;color:#888;font:10px 'DM Mono',monospace;letter-spacing:2px;padding:35px 10px 0}.credit strong{color:var(--red)}
 @media(max-width:700px){header{padding:0 6%}nav{gap:14px}nav a{font-size:9px}.hero{padding:75px 7% 55px}.hero h1{letter-spacing:-4px}main{padding:25px 6% 75px}.grid{grid-template-columns:1fr;gap:20px}.art{height:240px}footer{flex-wrap:wrap}}
+
+/* Refined hover motion for the project archive */
+@media (hover:hover) and (pointer:fine) {
+  .card {
+    transition: transform .38s cubic-bezier(.2,.75,.25,1),
+      border-color .38s ease, box-shadow .38s ease, background .38s ease;
+    will-change: transform;
+  }
+  .card:hover {
+    transform: translateY(-9px) scale(1.008);
+    border-color: #e3263690;
+    box-shadow: 0 22px 48px #0008;
+    background: #151313;
+  }
+  .card > a:first-child { display:block; overflow:hidden; }
+  .card .art {
+    transition: transform .6s cubic-bezier(.2,.75,.25,1), filter .45s ease;
+  }
+  .card:hover .art {
+    transform: scale(1.055);
+    filter: brightness(1.15) saturate(1.08);
+  }
+  .card .art span {
+    display:inline-block;
+    transition: transform .48s cubic-bezier(.2,.75,.25,1), letter-spacing .4s ease;
+  }
+  .card:hover .art span {
+    transform: scale(1.08) translateY(-4px);
+    letter-spacing: -.01em;
+  }
+  .card h2, .card .meta, .card > p {
+    transition: transform .3s ease, color .3s ease;
+  }
+  .card:hover h2 { transform: translateX(4px); }
+  .card:hover .meta { color: #ff6976; }
+  .qr-row img {
+    transition: transform .35s ease, box-shadow .35s ease;
+  }
+  .card:hover .qr-row img {
+    transform: translateY(-3px) rotate(-2deg);
+    box-shadow: 0 8px 22px #0008;
+  }
+  .qr-row a, nav a, .back, footer a {
+    transition: color .25s ease, transform .25s ease;
+  }
+  .qr-row a:hover, nav a:hover, .back:hover, footer a:hover {
+    transform: translateY(-2px);
+    color: #fff;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .card .art, .card .art span, .card h2, .card .meta,
+  .card > p, .qr-row img, .qr-row a, nav a, .back, footer a {
+    transition: none !important;
+  }
+}
 </style></head><body><header><a class="logo" href="index.html">LEOZONA<span>+</span></a><nav><a href="index.html">HOME</a><a href="index.html#services">SERVICES</a><a href="index.html#contact">CONTACT</a></nav><a class="back" href="index.html">← BACK</a></header><section class="hero"><p class="eyebrow">LEOZONA+ / PROJECT ARCHIVE</p><h1>SELECTED<br><em>PROJECTS.</em></h1><p>Eight creative website concepts. Each project has its own identity, visual language and experience. Scan a QR code or open a live demo.</p></section><main><div class="grid"><article class="card"><a href="demos/restaurant/" target="_blank" rel="noopener"><div class="art restaurant"><span>EMBER</span></div></a><div class="meta">HOSPITALITY / RESTAURANT</div><h2>EMBER</h2><p>A modern dining house</p><div class="qr-row"><img loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fleozonaplus-collab.github.io%2Fleozona%2Fdemos%2Frestaurant%2F" alt="QR code for EMBER"><a href="demos/restaurant/" target="_blank" rel="noopener">OPEN PROJECT ↗</a></div></article>
 <article class="card"><a href="demos/real-estate/" target="_blank" rel="noopener"><div class="art real-estate"><span>ATELIER</span></div></a><div class="meta">REAL ESTATE / PROPERTY</div><h2>ATELIER</h2><p>Exceptional property, considered living</p><div class="qr-row"><img loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fleozonaplus-collab.github.io%2Fleozona%2Fdemos%2Freal-estate%2F" alt="QR code for ATELIER"><a href="demos/real-estate/" target="_blank" rel="noopener">OPEN PROJECT ↗</a></div></article>
 <article class="card"><a href="demos/tech/" target="_blank" rel="noopener"><div class="art tech"><span>NEXORA</span></div></a><div class="meta">TECHNOLOGY / SAAS</div><h2>NEXORA</h2><p>Independent digital product studio</p><div class="qr-row"><img loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fleozonaplus-collab.github.io%2Fleozona%2Fdemos%2Ftech%2F" alt="QR code for NEXORA"><a href="demos/tech/" target="_blank" rel="noopener">OPEN PROJECT ↗</a></div></article>
