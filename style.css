@@ -393,3 +393,49 @@ footer {
 .work-preview{min-height:520px;background:radial-gradient(ellipse at 80% 55%,#45101755,transparent 42%)}
 .work-preview .work-intro{max-width:520px;color:#aaa;line-height:1.9;margin:-22px 0 30px;font-size:14px}
 .work-preview .work-credit{max-width:620px;text-align:left;margin-top:45px}
+
+
+/* Pricing — clean editorial cards */
+.pricing-section{position:relative;overflow:hidden;background:radial-gradient(ellipse at 12% 55%,#35101655,transparent 38%)}
+.pricing-intro{max-width:590px;color:#aaa;line-height:1.85;font-size:14px;margin:-25px 0 42px}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.price-card{position:relative;display:flex;flex-direction:column;min-height:470px;padding:30px 25px;background:linear-gradient(145deg,#171717,#0e0e0e);border:1px solid #ffffff1c;transition:transform .4s,border-color .4s,box-shadow .4s;overflow:hidden}
+.price-card:before{content:"";position:absolute;width:180px;height:180px;border:1px solid #e3263628;border-radius:50%;right:-100px;top:-100px;transition:transform .7s}
+.price-card:hover{transform:translateY(-9px);border-color:#e3263680;box-shadow:0 25px 65px #0008}
+.price-card:hover:before{transform:scale(1.7)}
+.featured-price{border-color:#e3263680;background:linear-gradient(150deg,#291014,#111)}
+.price-number{font:10px 'DM Mono',monospace;color:var(--red);letter-spacing:1.8px}
+.popular-tag{position:absolute;right:18px;top:20px;padding:7px 9px;background:var(--red);color:white;font:9px 'DM Mono',monospace;letter-spacing:.7px}
+.price-card h3{font-size:23px;letter-spacing:-.8px;margin:28px 0 9px}
+.price-desc{color:#999;font-size:12px;line-height:1.7;min-height:42px}
+.price{font-size:58px;font-weight:800;letter-spacing:-4px;margin:22px 0 20px;line-height:1}
+.price sup{font:18px 'DM Mono',monospace;color:var(--red);vertical-align:top;letter-spacing:0;margin-right:5px}
+.price .plus{font-size:25px;color:var(--red);letter-spacing:0}
+.price-card ul{list-style:none;border-top:1px solid #ffffff20;padding-top:18px;margin:0 0 26px}
+.price-card li{position:relative;color:#c4c4c4;font-size:12px;padding:7px 0 7px 19px;line-height:1.5}
+.price-card li:before{content:"+";position:absolute;left:0;color:var(--red);font-weight:800}
+.price-link{display:block;margin-top:auto;padding:15px 12px;text-align:center;background:#ffffff0b;border:1px solid #ffffff2b;font:10px 'DM Mono',monospace;letter-spacing:1px;transition:.3s}
+.price-link:hover{background:var(--red);border-color:var(--red);transform:translateY(-3px)}
+.featured-price .price-link{background:var(--red);border-color:var(--red)}
+.pricing-note{max-width:760px;color:#777;font-size:11px;line-height:1.8;margin:25px 0 20px}
+.custom-quote{display:inline-block;color:var(--red);font:10px 'DM Mono',monospace;letter-spacing:1px;border-bottom:1px solid #e3263666;padding-bottom:7px}
+.custom-quote:hover{color:white;border-color:white}
+
+/* More motion: ambient hero light, floating geometry and scroll entrances */
+.hero:after{content:"";position:absolute;width:430px;height:430px;right:7%;top:16%;border:1px solid #e3263625;border-radius:50%;box-shadow:0 0 90px #e3263610,inset 0 0 70px #e3263609;pointer-events:none;animation:heroHalo 12s ease-in-out infinite}
+.hero:before{content:"";position:absolute;width:18px;height:18px;right:13%;top:24%;border:1px solid #e32636;transform:rotate(45deg);animation:driftShape 8s ease-in-out infinite}
+.orbit{animation:orbitSpin 24s linear infinite}
+.ring{animation:ringSpin 18s linear infinite}
+.ring-two{animation:ringSpin 23s linear infinite reverse}
+.big-mark{animation:markFloat 8s ease-in-out infinite}
+.button,.text-link,.logo,nav a{transition:color .3s,background .3s,transform .3s}
+.text-link:hover{color:var(--red)}
+@keyframes orbitSpin{to{transform:rotate(330deg)}}
+@keyframes ringSpin{0%,100%{filter:brightness(.85)}50%{filter:brightness(1.5)}}
+@keyframes heroHalo{0%,100%{transform:scale(.94) rotate(0);opacity:.45}50%{transform:scale(1.08) rotate(18deg);opacity:.9}}
+@keyframes driftShape{0%,100%{transform:translate(0,0) rotate(45deg)}50%{transform:translate(-28px,35px) rotate(135deg)}}
+@keyframes markFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+.reveal{will-change:transform,opacity}
+@media(max-width:950px){.pricing-grid{grid-template-columns:1fr 1fr}.price-card:last-child{grid-column:1/-1;min-height:420px}}
+@media(max-width:750px){.pricing-grid{grid-template-columns:1fr}.price-card:last-child{grid-column:auto}.price-card{min-height:0}.hero:after{right:-45%;top:20%;opacity:.5}.pricing-intro{margin-top:-25px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
