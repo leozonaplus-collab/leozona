@@ -464,3 +464,54 @@ footer {
   height: 40px;
   border: 1px solid #ffffff35;
 }
+
+
+/* Refined controls + unmistakable pricing section */
+:root{--red:#d51f32;--red-bright:#f04452}
+.button,.price-link,.custom-quote,#soundToggle,.menu,.hero-price-link{
+  border-radius:999px!important;
+}
+.button{
+  display:inline-flex;align-items:center;justify-content:center;gap:15px;
+  min-height:54px;padding:0 27px!important;
+  color:#fff;background:linear-gradient(110deg,#b91427,#e52a3c 55%,#a90e20);
+  border:1px solid #ff5363a8;letter-spacing:1.2px;
+  box-shadow:0 8px 28px #d51f3226,inset 0 1px #ffffff35;
+  transition:transform .28s ease,box-shadow .28s ease,filter .28s ease;
+}
+.button span{font-size:17px;transition:transform .28s ease}
+.button:hover{background:linear-gradient(110deg,#ed3044,#a90e20);transform:translateY(-4px);box-shadow:0 14px 38px #d51f3245;filter:saturate(1.12)}
+.button:hover span{transform:translate(3px,-3px)}
+.text-link{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid #ffffff30;border-radius:999px;color:#eee;transition:.3s}
+.text-link:hover{border-color:#d51f32;background:#d51f3215;transform:translateY(-3px)}
+#soundToggle{padding:11px 18px;border:1px solid #ffffff35;background:#111;color:#eee;letter-spacing:1px;transition:.25s}
+#soundToggle:hover,.menu:hover{border-color:var(--red);color:#fff;background:#d51f3218}
+.menu{border:1px solid #ffffff35}
+.hero-price-link{display:inline-flex;align-items:center;gap:9px;margin-left:12px;padding:12px 18px;border:1px solid #ffffff28;background:#ffffff08;color:#aaa;font:10px 'DM Mono',monospace;letter-spacing:1px;transition:.3s}
+.hero-price-link strong{color:#fff;font-size:14px}
+.hero-price-link span{color:var(--red);font-size:15px}
+.hero-price-link:hover{border-color:#d51f32;background:#d51f3215;transform:translateY(-3px)}
+.pricing-section{scroll-margin-top:30px;padding-top:145px;padding-bottom:145px;background:radial-gradient(ellipse at 50% 15%,#65101c45,transparent 48%),#0d0d0e;border-top:1px solid #ffffff16;border-bottom:1px solid #ffffff16}
+.pricing-section .eyebrow{color:#ef5967}
+.pricing-section h2{max-width:900px;margin-bottom:25px}
+.pricing-intro{margin:0 0 48px;max-width:620px;font-size:15px}
+.pricing-grid{gap:22px}
+.price-card{min-height:500px;padding:34px 29px;border-radius:24px;background:linear-gradient(155deg,#1a1a1c,#101011 70%);border:1px solid #ffffff20;box-shadow:0 18px 55px #0005}
+.price-card:before{right:-75px;top:-75px}
+.price-card h3{font-size:25px;margin-top:34px}
+.price-desc{font-size:13px;min-height:48px}
+.price{font-size:66px;margin:28px 0 24px}
+.price-card ul{padding-top:20px}
+.price-card li{font-size:13px;padding:8px 0 8px 21px}
+.price-link{min-height:49px;display:flex;align-items:center;justify-content:center;padding:0 20px;border:1px solid #ffffff38;background:#ffffff08;color:#f5f2ee;font-size:10px;letter-spacing:1.2px}
+.price-link:hover,.featured-price .price-link{background:linear-gradient(110deg,#b91427,#e52a3c);border-color:#e52a3c;box-shadow:0 8px 25px #d51f3228}
+.featured-price{border:1px solid #d51f32;background:linear-gradient(155deg,#2b1116,#111)}
+.popular-tag{border-radius:999px;padding:8px 12px}
+.pricing-note{font-size:12px;margin:30px 0 22px}
+.custom-quote{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid #d51f3266;color:#f1a0a7}
+.custom-quote:hover{background:#d51f3218;border-color:#d51f32}
+@media(max-width:750px){
+ .hero-price-link{margin:12px 0 0}
+ .pricing-section{padding-top:100px;padding-bottom:100px}
+ .price-card{padding:28px 23px}
+}
