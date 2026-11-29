@@ -439,3 +439,28 @@ footer {
 @media(max-width:950px){.pricing-grid{grid-template-columns:1fr 1fr}.price-card:last-child{grid-column:1/-1;min-height:420px}}
 @media(max-width:750px){.pricing-grid{grid-template-columns:1fr}.price-card:last-child{grid-column:auto}.price-card{min-height:0}.hero:after{right:-45%;top:20%;opacity:.5}.pricing-intro{margin-top:-25px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+/* Rounded button system */
+.button,
+.price-link,
+.custom-quote,
+#soundToggle,
+.menu {
+  border-radius: 999px;
+}
+.button {
+  padding: 16px 25px;
+}
+.price-link {
+  border-radius: 999px;
+}
+#soundToggle {
+  padding: 10px 16px;
+  border: 1px solid #ffffff35;
+}
+.menu {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #ffffff35;
+}
