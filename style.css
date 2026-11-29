@@ -708,3 +708,128 @@ header .menu {
 @media (prefers-reduced-motion: reduce) {
   header nav a, header #soundToggle { transition: none; }
 }
+
+
+/* Site-wide pointer hover motion */
+@media (hover: hover) and (pointer: fine) {
+  header .logo,
+  header nav a,
+  header #soundToggle,
+  header .menu,
+  footer a,
+  .text-link,
+  .hero-price-link,
+  .custom-quote,
+  .gmail-button,
+  .email-link {
+    transition: transform .28s cubic-bezier(.2,.75,.25,1), color .28s ease,
+      background .28s ease, border-color .28s ease, box-shadow .28s ease;
+  }
+
+  header .logo:hover,
+  footer a:hover {
+    transform: translateY(-2px);
+  }
+
+  header nav a:hover {
+    transform: translateY(-3px);
+  }
+
+  .button:hover,
+  .price-link:hover,
+  .custom-quote:hover,
+  .gmail-button:hover,
+  .hero-price-link:hover,
+  .text-link:hover,
+  #soundToggle:hover,
+  .menu:hover {
+    transform: translateY(-4px) scale(1.025);
+  }
+
+  .service {
+    position: relative;
+    transition: transform .32s cubic-bezier(.2,.75,.25,1), padding .32s ease,
+      background .32s ease, border-color .32s ease;
+  }
+  .service:hover {
+    transform: translateX(10px);
+    padding-left: 14px;
+    background: linear-gradient(90deg, #d51f3214, transparent 75%);
+    border-top-color: #d51f3280;
+  }
+  .service h3,
+  .service span,
+  .service p {
+    transition: color .28s ease, transform .28s ease;
+  }
+  .service:hover h3 { transform: translateX(4px); color: #fff; }
+  .service:hover span { transform: scale(1.12); color: #ff6674; }
+  .service:hover p { color: #d0caca; }
+
+  .project,
+  .price-card {
+    will-change: transform;
+  }
+  .project {
+    transition: transform .35s cubic-bezier(.2,.75,.25,1),
+      border-color .35s ease, box-shadow .35s ease;
+  }
+  .project:hover {
+    transform: translateY(-7px);
+    border-color: #e3263670;
+    box-shadow: 0 18px 42px #0007;
+  }
+  .project .art {
+    transition: transform .55s cubic-bezier(.2,.75,.25,1), filter .4s ease;
+  }
+  .project:hover .art {
+    transform: scale(1.035);
+    filter: brightness(1.13) saturate(1.08);
+  }
+  .project .art span {
+    display: inline-block;
+    transition: transform .45s cubic-bezier(.2,.75,.25,1), letter-spacing .4s ease;
+  }
+  .project:hover .art span {
+    transform: scale(1.07) translateY(-3px);
+    letter-spacing: .02em;
+  }
+
+  .price-card:hover {
+    transform: translateY(-11px) scale(1.012);
+  }
+  .price-card li {
+    transition: transform .25s ease, color .25s ease;
+  }
+  .price-card li:hover {
+    transform: translateX(5px);
+    color: #fff;
+  }
+
+  .orb-stage:hover .orb-core {
+    filter: brightness(1.22) saturate(1.12);
+    transform: scale(1.055);
+    box-shadow: 0 0 125px #e3263670;
+  }
+  .orb-core { transition: transform .45s ease, filter .45s ease, box-shadow .45s ease; }
+  .orb-stage:hover .slab { filter: brightness(1.25); }
+  .slab { transition: filter .4s ease; }
+
+  .big-mark {
+    transition: color .4s ease, transform .4s ease;
+  }
+  .statement:hover .big-mark {
+    transform: translateY(-9px) scale(1.025);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service, .service h3, .service span, .service p,
+  .project, .project .art, .project .art span,
+  .price-card, .price-card li, .orb-core, .slab,
+  header .logo, header nav a, header #soundToggle,
+  header .menu, footer a, .text-link, .hero-price-link,
+  .custom-quote, .gmail-button, .email-link {
+    transition: none !important;
+  }
+}
