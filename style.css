@@ -387,3 +387,9 @@ footer {
 .art-beauty{background:radial-gradient(circle at 55% 40%,#c89b8d,#f0e8e2 60%,#b88778)!important}
 .work-credit{text-align:center;margin-top:52px;padding:22px 12px;border-top:1px solid #ffffff20;color:#888;font:10px 'DM Mono',monospace;letter-spacing:2px;text-transform:uppercase}
 .work-credit strong{color:var(--red)}
+
+
+/* Compact homepage work preview */
+.work-preview{min-height:520px;background:radial-gradient(ellipse at 80% 55%,#45101755,transparent 42%)}
+.work-preview .work-intro{max-width:520px;color:#aaa;line-height:1.9;margin:-22px 0 30px;font-size:14px}
+.work-preview .work-credit{max-width:620px;text-align:left;margin-top:45px}
