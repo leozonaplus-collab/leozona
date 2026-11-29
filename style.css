@@ -933,3 +933,136 @@ body::after {
 body, body :not(.pricing-section):not(.pricing-section *) {
   font-family: 'Plus Jakarta Sans', sans-serif !important;
 }
+
+
+/* MOBILE EXPERIENCE — layout tuned for narrow screens */
+@media (max-width: 750px) {
+  html { scroll-padding-top: 82px; }
+  body { overflow-x: clip; }
+  header {
+    height: 72px;
+    min-height: 72px;
+    padding: 0 20px;
+    gap: 10px;
+  }
+  header .logo { font-size: 20px; letter-spacing: -.8px; }
+  header #soundToggle {
+    margin-left: auto;
+    margin-right: 2px;
+    min-height: 34px;
+    padding: 0 10px;
+    font-size: 8px;
+    letter-spacing: .7px;
+  }
+  header .menu { flex: 0 0 38px; width: 38px; height: 38px; }
+  header nav {
+    top: 80px;
+    left: 16px;
+    right: 16px;
+    width: auto;
+    padding: 12px;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 0;
+    padding: 92px 24px 112px;
+    align-items: flex-start;
+    background-size: 64px 64px;
+  }
+  .hero-copy { width: 100%; max-width: 520px; }
+  .hero .eyebrow { max-width: 250px; margin-bottom: 24px; font-size: 9px; line-height: 1.7; letter-spacing: 1.5px; }
+  h1 {
+    max-width: 100%;
+    margin-bottom: 24px;
+    font-size: clamp(68px, 18vw, 100px);
+    line-height: .82;
+    letter-spacing: -.065em;
+  }
+  .description { max-width: 290px; font-size: 14px; line-height: 1.8; margin-bottom: 24px; }
+  .orb-stage {
+    width: 390px;
+    height: 390px;
+    right: -205px;
+    top: 48%;
+    opacity: .2;
+    pointer-events: none;
+  }
+  .orb { width: 230px; height: 230px; }
+  .hero-copy .button { min-height: 50px; padding: 0 21px !important; font-size: 10px; }
+  .hero-price-link {
+    display: flex;
+    width: fit-content;
+    min-height: 44px;
+    margin: 12px 0 0;
+    padding: 0 15px;
+    font-size: 9px;
+  }
+  .text-link { display: flex; width: fit-content; min-height: 44px; margin: 12px 0 0; padding: 0 17px; }
+  .hero-bottom {
+    left: 24px;
+    right: 24px;
+    bottom: 22px;
+    gap: 8px;
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 8px;
+    letter-spacing: .8px;
+  }
+
+  .section { padding: 82px 24px; }
+  h2 {
+    margin-bottom: 30px;
+    font-size: clamp(51px, 13.5vw, 76px);
+    line-height: .88;
+    letter-spacing: -.055em;
+  }
+  .eyebrow { margin-bottom: 20px; font-size: 9px; letter-spacing: 1.4px; }
+  .work-preview { min-height: 0; }
+  .work-preview .work-intro { margin: 0 0 25px; font-size: 13px; line-height: 1.8; }
+  .work-preview .work-credit { margin-top: 30px; font-size: 8px; line-height: 1.8; letter-spacing: 1.2px; }
+  .service { grid-template-columns: 30px minmax(0,1fr); gap: 8px 14px; padding: 24px 0; }
+  .service h3 { font-size: clamp(23px, 7vw, 29px); overflow-wrap: anywhere; }
+  .service p { font-size: 12px; line-height: 1.7; }
+  .statement { padding: 86px 24px; }
+  .statement h2 { max-width: 100%; }
+  .statement p:last-of-type { max-width: 270px; font-size: 13px; line-height: 1.8; }
+  .big-mark { right: 2%; top: 22%; font-size: 150px; opacity: .65; }
+  .contact { padding-top: 86px; padding-bottom: 86px; }
+  .contact p:not(.eyebrow) { font-size: 13px; line-height: 1.8; }
+  .gmail-button {
+    width: 100%;
+    min-height: 56px !important;
+    padding: 0 15px !important;
+    gap: 9px;
+    font-size: 9px;
+    letter-spacing: .5px;
+  }
+  .email-link { overflow-wrap: anywhere; font-size: 10px; }
+  footer {
+    padding: 28px 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    font-size: 9px;
+  }
+  footer p { line-height: 1.7; }
+
+  /* Keep pricing typography and card styling intact; only fit the layout. */
+  .pricing-section { padding-left: 24px; padding-right: 24px; }
+  .pricing-grid { grid-template-columns: minmax(0,1fr); gap: 16px; }
+  .price-card, .price-card:last-child { grid-column: auto; min-width: 0; }
+  .popular-tag { max-width: 118px; text-align: center; }
+  .custom-quote { max-width: 100%; min-height: 48px; padding: 10px 16px; white-space: normal; line-height: 1.6; }
+}
+@media (max-width: 390px) {
+  header { padding: 0 15px; }
+  header .logo { font-size: 18px; }
+  header #soundToggle { padding: 0 8px; font-size: 7px; }
+  .hero { padding-left: 20px; padding-right: 20px; }
+  h1 { font-size: clamp(63px, 17.5vw, 76px); }
+  .section, .statement, .contact { padding-left: 20px; padding-right: 20px; }
+  .pricing-section { padding-left: 20px; padding-right: 20px; }
+  .hero-bottom { left: 20px; right: 20px; }
+  .price-card { padding: 25px 20px; }
+}
