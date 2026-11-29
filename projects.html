@@ -152,6 +152,41 @@ body::after {
 /* Typography refresh */
 body, body * { font-family: 'Plus Jakarta Sans', sans-serif; }
 .hero h1, .hero h1 em { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+/* Mobile layout refinement */
+@media(max-width:700px){
+  header{
+    height:auto;min-height:72px;padding:14px 6%;
+    display:flex;flex-wrap:wrap;gap:12px 16px;
+  }
+  header .logo{font-size:20px}
+  header .back{margin-left:auto}
+  header nav{
+    order:3;width:100%;display:flex;justify-content:space-between;
+    gap:8px;padding-top:12px;border-top:1px solid #ffffff18;
+  }
+  header nav a{font-size:9px;letter-spacing:.7px}
+  .hero{padding:68px 7% 48px;background-size:62px 62px}
+  .hero h1{font-size:clamp(62px,15vw,88px);line-height:.86;letter-spacing:-.055em}
+  .hero p:last-child{font-size:13px;line-height:1.8}
+  main{padding:22px 5% 70px}
+  .grid{grid-template-columns:minmax(0,1fr);gap:18px}
+  .card{padding:12px;border-radius:16px}
+  .art{height:220px;margin-bottom:17px}
+  .art span{font-size:clamp(30px,9vw,48px);letter-spacing:-2px}
+  .card h2{font-size:28px}
+  .card>p{font-size:12px;line-height:1.7}
+  .qr-row{gap:12px}
+  .qr-row img{width:76px;height:76px}
+  .qr-row a{font-size:9px}
+  .credit{font-size:8px;line-height:1.8;letter-spacing:1px}
+  footer{padding:25px 6%;flex-direction:column;align-items:flex-start;gap:15px;font-size:9px}
+}
+@media(max-width:380px){
+  header nav a{font-size:8px}
+  .hero h1{font-size:clamp(56px,14.5vw,68px)}
+  .art{height:195px}
+}
 </style></head><body><header><a class="logo" href="index.html">LEOZONA<span>+</span></a><nav><a href="index.html">HOME</a><a href="index.html#services">SERVICES</a><a href="index.html#contact">CONTACT</a></nav><a class="back" href="index.html">← BACK</a></header><section class="hero"><p class="eyebrow">LEOZONA+ / PROJECT ARCHIVE</p><h1>SELECTED<br><em>PROJECTS.</em></h1><p>Eight creative website concepts. Each project has its own identity, visual language and experience. Scan a QR code or open a live demo.</p></section><main><div class="grid"><article class="card"><a href="demos/restaurant/" target="_blank" rel="noopener"><div class="art restaurant"><span>EMBER</span></div></a><div class="meta">HOSPITALITY / RESTAURANT</div><h2>EMBER</h2><p>A modern dining house</p><div class="qr-row"><img loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fleozonaplus-collab.github.io%2Fleozona%2Fdemos%2Frestaurant%2F" alt="QR code for EMBER"><a href="demos/restaurant/" target="_blank" rel="noopener">OPEN PROJECT ↗</a></div></article>
 <article class="card"><a href="demos/real-estate/" target="_blank" rel="noopener"><div class="art real-estate"><span>ATELIER</span></div></a><div class="meta">REAL ESTATE / PROPERTY</div><h2>ATELIER</h2><p>Exceptional property, considered living</p><div class="qr-row"><img loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fleozonaplus-collab.github.io%2Fleozona%2Fdemos%2Freal-estate%2F" alt="QR code for ATELIER"><a href="demos/real-estate/" target="_blank" rel="noopener">OPEN PROJECT ↗</a></div></article>
 <article class="card"><a href="demos/tech/" target="_blank" rel="noopener"><div class="art tech"><span>NEXORA</span></div></a><div class="meta">TECHNOLOGY / SAAS</div><h2>NEXORA</h2><p>Independent digital product studio</p><div class="qr-row"><img loading="lazy" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fleozonaplus-collab.github.io%2Fleozona%2Fdemos%2Ftech%2F" alt="QR code for NEXORA"><a href="demos/tech/" target="_blank" rel="noopener">OPEN PROJECT ↗</a></div></article>
