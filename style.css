@@ -358,3 +358,19 @@ footer {
   .service p { grid-column: 2; }
   footer { flex-wrap: wrap; gap: 20px; }
 }
+
+
+/* Portfolio demo cards */
+.projects { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.project:first-child { grid-row: auto; }
+.project .art, .project:first-child .art { height: 260px; }
+.demo-project > a { display: block; overflow: hidden; }
+.demo-project .art { transition: transform .6s, filter .6s; }
+.demo-project > a:hover .art { transform: scale(1.035); filter: brightness(1.18); }
+.demo-project h3 { margin-top: 18px; }
+.project-qr { display: flex; align-items: center; gap: 15px; margin-top: 18px; padding-top: 15px; border-top: 1px solid #ffffff22; }
+.project-qr img { width: 82px; height: 82px; background: #fff; padding: 5px; }
+.project-qr a { color: var(--red); font: 10px 'DM Mono', monospace; letter-spacing: .5px; }
+.project-qr a:hover { color: #fff; }
+@media(max-width: 950px) { .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media(max-width: 750px) { .projects { grid-template-columns: 1fr; } .project .art, .project:first-child .art { height: 300px; } }
