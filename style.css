@@ -895,25 +895,25 @@ body::after {
 }
 body::before {
   background:
-    radial-gradient(ellipse at 18% 28%, rgba(188, 20, 43, .20), transparent 34%),
-    radial-gradient(ellipse at 78% 38%, rgba(112, 12, 29, .16), transparent 31%),
-    radial-gradient(ellipse at 56% 86%, rgba(92, 20, 28, .13), transparent 36%),
-    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, .025), transparent 54%);
-  filter: blur(34px);
-  opacity: .9;
+    radial-gradient(ellipse at 14% 24%, rgba(213, 31, 50, .34), transparent 35%),
+    radial-gradient(ellipse at 84% 32%, rgba(139, 18, 39, .28), transparent 34%),
+    radial-gradient(ellipse at 52% 78%, rgba(112, 20, 35, .24), transparent 39%),
+    radial-gradient(ellipse at 35% 56%, rgba(255, 255, 255, .045), transparent 48%);
+  filter: blur(48px);
+  opacity: .96;
   transform: translate3d(-3%, -2%, 0) scale(1.05);
-  animation: leozonaAmbientFlow 28s ease-in-out infinite alternate;
+  animation: leozonaAmbientFlow 19s ease-in-out infinite alternate;
 }
 body::after {
   inset: -10%;
   background-image:
-    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
-  background-size: 92px 92px;
-  opacity: .22;
+    linear-gradient(rgba(255,255,255,.027) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.027) 1px, transparent 1px);
+  background-size: 78px 78px;
+  opacity: .2;
   mask-image: radial-gradient(ellipse at 50% 45%, #000 18%, transparent 78%);
   -webkit-mask-image: radial-gradient(ellipse at 50% 45%, #000 18%, transparent 78%);
-  animation: leozonaGridDrift 42s linear infinite;
+  animation: leozonaGridDrift 28s linear infinite;
 }
 @keyframes leozonaAmbientFlow {
   0% { transform: translate3d(-4%, -2%, 0) scale(1.02) rotate(-2deg); }
@@ -1065,4 +1065,20 @@ body, body :not(.pricing-section):not(.pricing-section *) {
   .pricing-section { padding-left: 20px; padding-right: 20px; }
   .hero-bottom { left: 20px; right: 20px; }
   .price-card { padding: 25px 20px; }
+}
+
+
+/* More visible slow-moving ambient light on phones */
+@media (max-width: 750px) {
+  body::before {
+    inset: -24%;
+    filter: blur(30px);
+    opacity: .82;
+    animation-duration: 23s;
+  }
+  body::after {
+    background-size: 58px 58px;
+    opacity: .13;
+    animation-duration: 34s;
+  }
 }
